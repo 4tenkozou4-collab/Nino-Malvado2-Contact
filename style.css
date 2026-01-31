@@ -1,0 +1,123 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+h1, h2 {
+    margin: 0;
+}
+
+a{
+     text-decoration: none;
+     padding:15px;
+}
+
+
+header{
+    background:#111;
+}
+
+.header-container{
+    max-width:1200px;
+    margin: 0 auto;
+}
+
+.header-left h1{
+    color:white;
+}
+
+
+.header-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    padding: 20px 30px;
+    
+}
+
+.header-right{
+    display: flex;
+    align-items: center;
+    height: 90px;
+    background-color: transparent;
+    
+
+}
+
+.header-right a{
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    height: 100%;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size:1.4rem;
+    
+}
+
+.header-right a:hover{
+  background-color:rgb(64, 58, 58);
+
+}
+
+
+
+
+
+
+footer {
+  background-color: rgba(117, 109, 108, 0.684);
+  padding: 40px 20px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-left {
+  padding: 16px;
+  text-align: left; /* 中央寄せにしたければ 'center' に変えるだけ */
+  flex: 1;
+}
+
+.footer-left h3{
+    font-size:2.3rem;
+}
+
+.footer-right {
+    
+    font-weight: bold;
+    text-decoration: none;
+    font-size:1.4rem;
+    padding: 16px;
+    flex: 0 0 auto;
+}
+
+.footer-right li{
+    list-style:none;
+    
+}
+
+.footer-right a{
+    color: white;
+    display: inline-block; 
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+.footer-right a:hover{
+  background-color:rgb(98, 94, 94);
+}
